@@ -2,7 +2,7 @@
 
 source 'https://rubygems.org'
 
-gem 'fastlane', '~> 2.242'
+gem 'fastlane', '~> 2.243'
 gem 'fastlane-plugin-wpmreleasetoolkit', '~> 15.4'
 # To avoid errors like:
 #
